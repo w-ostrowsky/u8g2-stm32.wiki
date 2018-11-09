@@ -1,8 +1,10 @@
 Repository contains project for stm32 nucleo board L432KC.
-This repository is prepared to build with eclipse., but it's easy to
+
+This repository is prepared to build with eclipse, but it's easy to
 adapt it to cmake or scons built tools.
 
 getting started:
+
 requirements:
 * eclipse with CDT plugin
 * installed stm32 workbench plugin from:
