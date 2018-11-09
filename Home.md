@@ -1,4 +1,3 @@
-HOME:
 Repository contains project for stm32 nucleo board L432KC.
 This repository is prepared to build with eclipse., but it's easy to
 adapt it to cmake or scons built tools.
