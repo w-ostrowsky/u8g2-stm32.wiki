@@ -1,0 +1,25 @@
+Repository contains demo for stm32 Nucleo board L432KC and OLED display driven with SH1106 chip.
+
+This repository is prepared to build with eclipse, but it's easy to
+fit it with cmake or scons built tools.
+
+## getting started:
+
+requirements:
+* eclipse with CDT plugin
+* installed stm32 workbench plugin from:
+[ac6 tools](http://www.ac6-tools.com/Eclipse-updates/org.openstm32.system-workbench.update-site-v2)
+* for linux hosts, udev with configured rules to painless handle stm32 dev boards 
+* target board with Oled display connected to SPI interface
+
+get the code:
+git clone https://github.com/w-ostrowsky/u8g2-stm32.git
+git submodule update --init
+
+## import project in to eclipse IDE:
+Repository contains configured eclipse project that should work out of the box.
+open eclipse and then click menu: File > Import...
+chose: 'Existing project into Workspace'
+then navigate to directory contains local repository.
+In import tab, mark 'u8g2lib_nucleo32' then press 'Finish'
+
