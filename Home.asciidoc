@@ -13,13 +13,19 @@ requirements:
 * target board with Oled display connected to SPI interface
 
 get the code:
+
 git clone https://github.com/w-ostrowsky/u8g2-stm32.git
+
 git submodule update --init
 
 ## import project in to eclipse IDE:
 Repository contains configured eclipse project that should work out of the box.
+
 open eclipse and then click menu: File > Import...
+
 chose: 'Existing project into Workspace'
+
 then navigate to directory contains local repository.
+
 In import tab, mark 'u8g2lib_nucleo32' then press 'Finish'
 
