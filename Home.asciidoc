@@ -5,14 +5,17 @@ fit it with cmake or scons built tools.
 
 ## getting started:
 
-requirements:
+*requirements:*
+
 * eclipse with CDT plugin
-* installed stm32 workbench plugin from:
-[ac6 tools](http://www.ac6-tools.com/Eclipse-updates/org.openstm32.system-workbench.update-site-v2)
+
+* installed stm32 workbench plugin from: http://www.ac6-tools.com/Eclipse-updates/org.openstm32.system-workbench.update-site-v2[ac6-tools]
+
 * for linux hosts, udev with configured rules to painless handle stm32 dev boards 
+
 * target board with Oled display connected to SPI interface
 
-get the code:
+*get the code:*
 
 git clone https://github.com/w-ostrowsky/u8g2-stm32.git
 
